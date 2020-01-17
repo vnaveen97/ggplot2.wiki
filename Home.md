@@ -1,1 +1,1 @@
-Welcome to the ggplot! [](https://drive.google.com/open?id=1sdAp0N7PJYEnzHUZllM1Cc2hL6TquC_G)
+Welcome to the ggplot!
